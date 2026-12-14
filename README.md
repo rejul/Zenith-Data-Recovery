@@ -78,31 +78,7 @@ For the design and the published research behind it, see
 - Always recover to a different physical drive.
 - On SSDs, deleted data may already be erased by TRIM; recovery is not guaranteed.
 
-## Build from source
 
-Requirements: Windows 10/11, Rust (stable), Node.js and npm.
-
-```powershell
-cd apps\desktop
-npm install
-npm run release:portable
-```
-
-This produces a portable build in `release\portable`. See
-[`BUILDING.md`](BUILDING.md) for full details, and run the Rust tests with
-`cargo test` from the repository root.
-
-### Project layout
-
-```
-apps/desktop        Tauri 2 + React/TypeScript app
-crates/core-io      Raw disk I/O, fast copy-out, hashing, memory profiling
-crates/case-db      SQLite case database and folder browsing
-crates/simple-scan  Fast scan (NTFS / FAT / exFAT)
-crates/deep-scan    Signature carving and resumable deep scan
-crates/ai-byok      Optional bring-your-own-key AI helper
-crates/cli          Command-line front end
-```
 
 ## Optional tools
 
