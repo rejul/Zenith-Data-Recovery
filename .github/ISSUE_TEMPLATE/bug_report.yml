@@ -1,0 +1,56 @@
+name: Bug Report
+description: Report a crash, wrong file tree, corrupted recovery output, or UI bug in Zenith Data Recovery.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Zenith Data Recovery (`v0.1.0-alpha`). Please do not attach private recovered files or API keys.
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      description: Version shown on the About page
+      placeholder: "0.1.0-alpha"
+    validations:
+      required: true
+  - type: dropdown
+    id: scan_mode
+    attributes:
+      label: Scan / Action Mode
+      options:
+        - Simple Scan (Fast Scan)
+        - Deep Scan
+        - File Recovery (Copy-Out)
+        - Resume / Import Save
+        - AI Integration
+        - UI / Tree Browsing
+    validations:
+      required: true
+  - type: dropdown
+    id: filesystem
+    attributes:
+      label: Source Filesystem / Media
+      options:
+        - NTFS
+        - FAT32
+        - exFAT
+        - RAW / Formatted / Unallocated
+        - Disk Image (.img / .dd)
+        - Unknown
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Select drive ...
+        2. Start ...
+        3. Observe ...

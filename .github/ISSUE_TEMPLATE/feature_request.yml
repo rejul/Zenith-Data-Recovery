@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a file format signature, filesystem parser improvement, or UI enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe what you'd like Zenith Data Recovery to support.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Why is this useful?
+      description: Real-world recovery scenario or comparison.
