@@ -1,0 +1,18 @@
+Zenith Data Recovery - Proprietary Freeware (Alpha Release)
+Copyright (c) 2026 Rejul (RJ). All Rights Reserved.
+
+Zenith Data Recovery is closed-source proprietary freeware.
+You may download, install, and run official compiled releases free of charge
+for evaluation and personal testing, subject to the terms in EULA.txt.
+
+You may NOT:
+- Reverse engineer, decompile, disassemble, or attempt to extract source code.
+- Modify, patch, or redistribute official binaries or assets without prior
+  written permission from the Developer.
+
+Provided "AS IS" without warranty of any kind. Data recovery can fail and may
+corrupt data or drives; always keep independent backups and recover to a
+different physical drive.
+
+See EULA.txt for full license terms and THIRD_PARTY_LICENSES.txt for notices
+covering bundled open-source components (including The Sleuth Kit).

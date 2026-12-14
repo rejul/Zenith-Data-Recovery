@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Local release binaries (upload binaries to GitHub Releases, not git)
+*.zip
+*.exe
+*.msi
+*.7z
+release/

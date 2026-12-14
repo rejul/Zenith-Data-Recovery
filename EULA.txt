@@ -1,0 +1,220 @@
+ZENITH DATA RECOVERY
+END USER LICENSE AGREEMENT (EULA)
+Proprietary Freeware - Alpha Release
+
+Software:   Zenith Data Recovery, version 0.1-alpha (the "Software")
+Developer:  Rejul (RJ) (the "Developer")
+Copyright (c) 2026 Rejul (RJ). All Rights Reserved.
+
+PLEASE READ THIS AGREEMENT CAREFULLY. BY INSTALLING, COPYING OR USING THE
+SOFTWARE YOU ACCEPT ALL OF ITS TERMS. IF YOU DO NOT ACCEPT THEM, DO NOT
+INSTALL OR USE THE SOFTWARE.
+
+--------------------------------------------------------------------------
+1. OWNERSHIP AND COPYRIGHT
+--------------------------------------------------------------------------
+1.1  The Software, including its compiled binary, user interface, text,
+     graphics, icons, logos, algorithms, file formats and documentation, is
+     the original work of the Developer and is protected by copyright and
+     other intellectual property laws and treaties, including the Berne
+     Convention for the Protection of Literary and Artistic Works, the WIPO
+     Copyright Treaty and the laws of the countries in which it is used.
+1.2  ALL RIGHTS ARE RESERVED. The Software is licensed, not sold. No title
+     to, or ownership of, the Software or any intellectual property in it
+     passes to you. Any right not expressly granted in this Agreement is
+     reserved by the Developer.
+1.3  The Software is closed-source. No source code is provided or licensed.
+
+--------------------------------------------------------------------------
+2. GRANT OF LICENSE (ALPHA EVALUATION)
+--------------------------------------------------------------------------
+2.1  Subject to your continued compliance with this Agreement, the Developer
+     grants you a free, worldwide, non-exclusive, non-transferable,
+     non-sublicensable and revocable license to install and run the
+     compiled binary of the Software on computers that you own or control,
+     solely for evaluation and testing during the Alpha phase.
+2.2  This license is provided at no charge. It does not include any right to
+     receive support, maintenance, updates, bug fixes or future versions.
+2.3  The Developer may revoke or suspend this license, in whole or in part,
+     at any time and for any reason, with or without notice, including by
+     ending the Alpha phase.
+2.4  The Software is an unfinished Alpha release. Features may be incomplete,
+     change, or be removed, and results may be inaccurate or incomplete.
+
+--------------------------------------------------------------------------
+3. RESTRICTIONS
+--------------------------------------------------------------------------
+3.1  Except to the narrow extent that applicable mandatory law expressly
+     permits despite this restriction (for example, decompilation strictly
+     necessary to achieve interoperability of an independently created
+     program, where the information is not otherwise readily available and
+     after first asking the Developer), you must not, and must not allow
+     anyone else to:
+     (a) reverse engineer, decompile, disassemble, or otherwise attempt to
+         derive the source code, algorithms, file formats or internal
+         structure of the Software;
+     (b) modify, adapt, translate, patch, or create derivative works of the
+         Software, or remove, alter or obscure any copyright, trademark or
+         other proprietary notice, including this Agreement;
+     (c) copy, redistribute, sell, rent, lease, lend, sublicense, host,
+         publish, or otherwise make the Software available to third
+         parties, in whole or in part, in any form;
+     (d) circumvent, disable or tamper with any technical protection, usage
+         limit or licensing mechanism of the Software;
+     (e) use the Software to build a competing product or service, or to
+         benchmark and publish the results without the Developer's written
+         permission;
+     (f) use the Software in violation of any applicable law or regulation.
+3.2  Information obtained under any mandatory-law exception in clause 3.1
+     may be used only for the permitted purpose and must not be disclosed
+     to third parties or used to build a similar product.
+
+--------------------------------------------------------------------------
+4. AUTHORIZED USE ONLY
+--------------------------------------------------------------------------
+4.1  The Software reads storage devices and disk images at a low level and
+     can reveal deleted and private data. You may use it only on storage
+     media, devices, files and images that you own, or for which you have
+     the explicit legal authority or permission of the owner to access.
+4.2  You are solely responsible for complying with all laws and regulations
+     that apply to your use, wherever you are, including data protection
+     and privacy laws (such as, where applicable, the EU/UK GDPR and
+     equivalent national laws), computer misuse and unauthorized-access
+     laws, telecommunications and interception laws, and any rules on
+     handling evidence, confidential information or personal data.
+4.3  You must not use the Software to access, recover, copy or disclose data
+     belonging to another person or organization without lawful authority.
+4.4  The Software may require administrator privileges to read raw disks.
+     Granting those privileges is your decision and your responsibility.
+4.5  Recovered data may include personal information of other people. You
+     are the controller/responsible party for any such data you recover and
+     for how you store, protect, use and delete it.
+
+--------------------------------------------------------------------------
+5. OPTIONAL AI FEATURES AND THIRD-PARTY SERVICES
+--------------------------------------------------------------------------
+5.1  Optional features may let you connect your own account or key for a
+     third-party or local AI service. These features are off until you use
+     them and only act when you start them and confirm.
+5.2  If you use such a feature with a remote service, snippets of your
+     recovered data are sent to that service under your own agreement with
+     it. The Developer does not control, receive or store that data, and is
+     not responsible for the provider's handling of it. Do not use these
+     features on data you are not permitted to share.
+5.3  AI output can be wrong. You must verify any name, join or suggestion
+     before relying on it.
+
+--------------------------------------------------------------------------
+6. THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------
+6.1  The Software includes or works with third-party components that are
+     licensed under their own terms, listed in the file
+     THIRD_PARTY_LICENSES.txt. Those terms apply to those components only.
+     Nothing in this Agreement limits any right you have under them.
+6.2  Independent tools that are not part of the Software and are not
+     distributed with it remain subject solely to their own licenses.
+
+--------------------------------------------------------------------------
+7. DATA-LOSS WARNING AND RECOMMENDED PRECAUTIONS
+--------------------------------------------------------------------------
+7.1  DATA RECOVERY IS INHERENTLY RISKY. This is Alpha software. Reading,
+     scanning or recovering from a failing or damaged device can worsen its
+     condition. Recovered files may be incomplete, corrupted or wrong, and
+     files may fail to be found at all.
+7.2  The Developer strongly recommends that you: (a) test the Software only
+     on read-only disk images or on copies of your data; (b) never save
+     recovered files onto the device you are recovering from; (c) keep
+     independent backups; and (d) stop using a failing device and consult a
+     professional data recovery service for irreplaceable data.
+
+--------------------------------------------------------------------------
+8. DISCLAIMER OF WARRANTY
+--------------------------------------------------------------------------
+8.1  TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS
+     PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT
+     WARRANTY OF ANY KIND. THE DEVELOPER DISCLAIMS ALL WARRANTIES AND
+     CONDITIONS, EXPRESS, IMPLIED OR STATUTORY, INCLUDING ANY WARRANTY OF
+     MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR
+     PURPOSE, ACCURACY, COMPLETENESS, NON-INFRINGEMENT, TITLE, QUIET
+     ENJOYMENT, OR THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED,
+     SECURE, OR WILL RECOVER ANY PARTICULAR DATA.
+8.2  No advice or information, oral or written, creates any warranty.
+
+--------------------------------------------------------------------------
+9. LIMITATION OF LIABILITY
+--------------------------------------------------------------------------
+9.1  TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DEVELOPER SHALL
+     NOT BE LIABLE FOR ANY LOSS OF OR DAMAGE TO DATA, DRIVE OR DEVICE
+     CORRUPTION OR FAILURE, FAILED OR INCOMPLETE RECOVERY, LOSS OF PROFITS,
+     REVENUE, BUSINESS, GOODWILL OR SAVINGS, OR ANY INDIRECT, INCIDENTAL,
+     SPECIAL, EXEMPLARY, PUNITIVE OR CONSEQUENTIAL DAMAGES, ARISING OUT OF
+     OR RELATED TO THE SOFTWARE OR THIS AGREEMENT, HOWEVER CAUSED AND UNDER
+     ANY THEORY OF LIABILITY (CONTRACT, TORT INCLUDING NEGLIGENCE, STRICT
+     LIABILITY OR OTHERWISE), EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+     DAMAGES.
+9.2  TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DEVELOPER'S
+     TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SOFTWARE
+     SHALL NOT EXCEED THE AMOUNT YOU PAID FOR IT, WHICH IS ZERO.
+9.3  Some jurisdictions do not allow certain disclaimers or limitations,
+     including for death or personal injury caused by negligence, fraud, or
+     liability that cannot lawfully be excluded. Nothing in this Agreement
+     excludes or limits liability that cannot be excluded or limited under
+     applicable law, or any non-waivable statutory rights you may have as a
+     consumer. In that case these terms apply only to the extent permitted.
+
+--------------------------------------------------------------------------
+10. INDEMNITY
+--------------------------------------------------------------------------
+10.1 To the extent permitted by law, you agree to indemnify and hold the
+     Developer harmless from claims, losses and expenses arising from your
+     use of the Software in breach of this Agreement or applicable law,
+     including use on media you were not authorized to access.
+
+--------------------------------------------------------------------------
+11. TERMINATION
+--------------------------------------------------------------------------
+11.1 This Agreement and the license in it end automatically if you breach
+     any term, or when the Developer revokes the license or ends the Alpha
+     phase. You may end it at any time by uninstalling the Software and
+     deleting all copies.
+11.2 On termination you must stop using the Software and delete all copies.
+     Clauses 1, 3, 4, 7, 8, 9, 10, 12 and 13 survive termination.
+
+--------------------------------------------------------------------------
+12. FUTURE VERSIONS AND CHANGES TO LICENSING
+--------------------------------------------------------------------------
+12.1 The Developer reserves the right to end the Alpha phase and to release
+     future versions, or any part of the Software, under different terms,
+     including commercial (paid) license terms or an open-source license,
+     at the Developer's sole discretion. A future version may require
+     acceptance of new terms. Nothing in this Agreement obliges the
+     Developer to release any version free of charge.
+12.2 The Developer may update this Agreement for new releases. Continued use
+     of a release after new terms are presented means you accept them for
+     that release.
+
+--------------------------------------------------------------------------
+13. GENERAL
+--------------------------------------------------------------------------
+13.1 Export and sanctions. You must comply with all export-control, trade
+     and sanctions laws that apply to you and to your use of the Software,
+     and must not use it where prohibited by such laws.
+13.2 Feedback. If you send the Developer suggestions or bug reports, you
+     grant the Developer a perpetual, worldwide, royalty-free right to use
+     them without obligation to you.
+13.3 Governing law. To the extent permitted by applicable law, this
+     Agreement is governed by the laws of the country in which the
+     Developer resides, excluding its conflict-of-laws rules and the United
+     Nations Convention on Contracts for the International Sale of Goods.
+     This does not deprive consumers of mandatory protections of the law of
+     their place of residence.
+13.4 Severability. If any part of this Agreement is held unenforceable, it
+     will be enforced to the maximum extent permissible and the rest remains
+     in effect.
+13.5 No waiver. A failure to enforce any right is not a waiver of it.
+13.6 Entire agreement. This Agreement, with THIRD_PARTY_LICENSES.txt, is the
+     entire agreement about the Software and replaces earlier understandings
+     about it. If this text is translated, the English version prevails
+     where the law allows.
+
+Copyright (c) 2026 Rejul (RJ). All Rights Reserved.
