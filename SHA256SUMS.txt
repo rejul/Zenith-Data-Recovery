@@ -1,1 +1,2 @@
+ef02eac01a4fb19ce2b4e18d019cdcdace9cfc97aec504b4d21f7b53622d93ff *ZenithDataRecovery-0.2.0-alpha-setup.exe
 17210c700cbeebb5aa4060b03b688ee73f7e54e4268c7f3e30b5f2ad6daad588 *ZenithDataRecovery-0.2.0-alpha-portable.zip

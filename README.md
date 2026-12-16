@@ -11,6 +11,8 @@ Recover deleted, formatted, or lost files from **NTFS, FAT32, exFAT, BitLocker, 
 
 ![Zenith Data Recovery - Recovery Source](docs/screenshots/recovery-source.jpg)
 
+> **Open-Source Plan:** Zenith Data Recovery is currently released as freeware binaries during `alpha` testing. **Once it reaches a high-level `beta`, we will upload and open-source the full source code.**
+>
 > See **[CHANGELOG.md](CHANGELOG.md)** for the full `v0.2.0-alpha` release notes.
 
 ---
