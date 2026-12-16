@@ -11,7 +11,19 @@ Recover deleted, formatted, or lost files from **NTFS, FAT32, exFAT, BitLocker, 
 
 ![Zenith Data Recovery - Recovery Source](docs/screenshots/recovery-source.jpg)
 
-> **Open-Source Plan:** Zenith Data Recovery is currently released as freeware binaries during `alpha` testing. **Once it reaches a high-level `beta`, we will upload and open-source the full source code.**
+> [!IMPORTANT]
+> **Roadmap & Open-Source Plan (Alpha -> Beta):**
+> Current `v0.2.0-alpha` builds are released as closed-source freeware binaries while we stabilize the core recovery engines (BitLocker, encrypted APFS, Deep Fragment Reassembly, DVR/mobile carving) and finalize licensing. **Once the project reaches a stable `beta`, the full source code will be published under an open-source copyleft license (`GPL-3.0` / `AGPL-3.0`).**
+>
+> **Safe Testing & Verification Right Now:**
+> - **Checksums (`SHA256SUMS.txt`):**
+>   - `ZenithDataRecovery-0.2.0-alpha-setup.exe` (`31.8 MB`): `ef02eac01a4fb19ce2b4e18d019cdcdace9cfc97aec504b4d21f7b53622d93ff`
+>   - `ZenithDataRecovery-0.2.0-alpha-portable.zip` (`49.8 MB`): `17210c700cbeebb5aa4060b03b688ee73f7e54e4268c7f3e30b5f2ad6daad588`
+> - **VirusTotal Scans:** [Setup `.exe` Report](https://www.virustotal.com/gui/file/ef02eac01a4fb19ce2b4e18d019cdcdace9cfc97aec504b4d21f7b53622d93ff/detection) · [Portable `.zip` Report](https://www.virustotal.com/gui/file/17210c700cbeebb5aa4060b03b688ee73f7e54e4268c7f3e30b5f2ad6daad588?nocache=1)
+>   - *Note on Heuristic Flags:* Unsigned disk-recovery binaries that open raw block devices (`CreateFileW` on `\\.\PhysicalDriveN` / `\\.\X:`) and issue `DeviceIoControl` sector-geometry queries can occasionally trigger 1–2 generic heuristic flags (such as `Generic.ml` or `Unsafe`) from lesser-known AV engines. Verify the SHA-256 hash above before running.
+> - **Safe Virtual Disk Testing:** Test read-only on a virtual `.img` / `.dd` disk image first — no need to risk a live physical drive.
+>
+> **Cautious about running closed-source alpha builds?** **Star & Watch** this repository to get notified the moment the auditable `beta` source code drops!
 >
 > See **[CHANGELOG.md](CHANGELOG.md)** for the full `v0.2.0-alpha` release notes.
 
@@ -53,6 +65,19 @@ Download the latest `v0.2.0-alpha` release from **[GitHub Releases](https://gith
 2. **Windows Installer:** Run the NSIS setup `.exe` (`zenith-mcp.exe` is installed under `resources\mcp\`).
 3. **Verify Checksum:** Check the SHA-256 hash against [`SHA256SUMS.txt`](SHA256SUMS.txt).
 4. Follow **[INSTALL_GUIDE.md](INSTALL_GUIDE.md)** and **[docs/MCP_SETUP.md](docs/MCP_SETUP.md)** for setup details.
+
+---
+
+## Future Roadmap
+
+- **Phase 1 — `v0.2.x-alpha` (Current: Hardware QA & Stabilization):**
+  - Community testing and edge-case hardening across **BitLocker**, **encrypted APFS**, **Linux `ext2/3/4`**, **Dahua/Hikvision/AvTech DVRs**, and **iOS/Android Mobile Recovery**.
+  - Publish safe sample `.img` test fixtures so testers can verify recovery and Deep Fragment Reassembly without risking physical drives.
+- **Phase 2 — `beta` Milestone (Open-Source Release):**
+  - Publish the **full source code** under a copyleft open-source license (**`GPL-3.0`** / **`AGPL-3.0`**) for full security auditability and community PRs.
+  - Set up automated GitHub Actions release builds, checksum generation, and contributor guidelines.
+- **Phase 3 — `v1.0` & Beyond:**
+  - Expanded RAID / LVM / Storage Spaces reconstruction, deeper mobile & encrypted container support, and broader MCP agent automation workflows.
 
 ---
 
