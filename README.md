@@ -17,10 +17,10 @@ Recover deleted, formatted, or lost files from **NTFS, FAT32, exFAT, BitLocker, 
 >
 > **Safe Testing & Verification Right Now:**
 > - **Checksums (`SHA256SUMS.txt`):**
->   - `ZenithDataRecovery-0.2.0-alpha-setup.exe` (`31.8 MB`): `ef02eac01a4fb19ce2b4e18d019cdcdace9cfc97aec504b4d21f7b53622d93ff`
->   - `ZenithDataRecovery-0.2.0-alpha-portable.zip` (`49.8 MB`): `17210c700cbeebb5aa4060b03b688ee73f7e54e4268c7f3e30b5f2ad6daad588`
-> - **VirusTotal Scans:** [Setup `.exe` Report](https://www.virustotal.com/gui/file/ef02eac01a4fb19ce2b4e18d019cdcdace9cfc97aec504b4d21f7b53622d93ff/detection) · [Portable `.zip` Report](https://www.virustotal.com/gui/file/17210c700cbeebb5aa4060b03b688ee73f7e54e4268c7f3e30b5f2ad6daad588?nocache=1)
->   - *Note on Heuristic Flags:* Unsigned disk-recovery binaries that open raw block devices (`CreateFileW` on `\\.\PhysicalDriveN` / `\\.\X:`) and issue `DeviceIoControl` sector-geometry queries can occasionally trigger 1–2 generic heuristic flags (such as `Generic.ml` or `Unsafe`) from lesser-known AV engines. Verify the SHA-256 hash above before running.
+>   - `ZenithDataRecovery-0.2.0-alpha-setup.exe` (`31.8 MB`): `f45d772e126cb15a585a3bccc83ff4f51a9cfd3d3820a4f8a78b1ac1bade103e`
+>   - `ZenithDataRecovery-0.2.0-alpha-portable.zip` (`49.9 MB`): `fc371033f1ed06bf48e883a999561e334636f8ccb351fa33cc9f24b3441faac5`
+> - **VirusTotal Scans:** [Setup `.exe` Report](https://www.virustotal.com/gui/file/f45d772e126cb15a585a3bccc83ff4f51a9cfd3d3820a4f8a78b1ac1bade103e?nocache=1) · [Portable `.zip` Report](https://www.virustotal.com/gui/file/fc371033f1ed06bf48e883a999561e334636f8ccb351fa33cc9f24b3441faac5?nocache=1)
+>   - *Note on Heuristic Flags (`!ml`):* Unsigned disk-recovery binaries and NSIS installers that bundle embedded executables and open raw block devices (`CreateFileW` on `\\.\PhysicalDriveN` / `\\.\X:` and `DeviceIoControl` sector-geometry queries) can trigger generic ML heuristic flags such as `Trojan:Script/Wacatac.C!ml` or `Generic.ml`. The `!ml` suffix indicates a machine-learning heuristic on an unsigned binary rather than a verified signature. Verify the SHA-256 hash above before running, or test read-only on a virtual `.img` / `.dd` disk image first.
 > - **Safe Virtual Disk Testing:** Test read-only on a virtual `.img` / `.dd` disk image first — no need to risk a live physical drive.
 >
 > **Cautious about running closed-source alpha builds?** **Star & Watch** this repository to get notified the moment the auditable `beta` source code drops!
@@ -49,6 +49,7 @@ Recover deleted, formatted, or lost files from **NTFS, FAT32, exFAT, BitLocker, 
   - Browse by **Path**, **By type**, or **Deleted**, with live search, type/status filter chips, folder checkboxes, and Icon / List / Details views.
 
 ![Zenith Data Recovery - Scan & Tree](docs/screenshots/scan-and-tree.jpg)
+
 - **Safe Copy-Out Recovery:**
   - Multi-threaded recovery with SHA-256 verification, bad-sector handling, and same-drive / low-space warnings.
 - **Local-First AI & MCP Integration:**
