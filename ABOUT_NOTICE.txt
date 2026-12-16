@@ -1,0 +1,8 @@
+Zenith Data Recovery v0.2.0-alpha - Copyright (c) 2026 Rejul (RJ). All Rights Reserved.
+Proprietary freeware, protected by international copyright law (Berne Convention).
+Free to use for evaluation only; no reverse engineering, modification or redistribution.
+ALPHA WARNING: data recovery can fail and may corrupt data or drives. Use at your own risk.
+Test only on read-only disk images or copies, and keep independent backups.
+Scan only media you own or are legally authorized to access; follow your local laws.
+Includes The Sleuth Kit (IBM Public License 1.0 / Common Public License 1.0), see THIRD_PARTY_LICENSES.txt.
+PhotoRec (CGSecurity, GPLv2+) is a separate optional tool you supply yourself; it is not included.

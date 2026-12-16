@@ -1,5 +1,5 @@
 ZENITH DATA RECOVERY - THIRD-PARTY NOTICES
-Version 0.1-alpha
+Version 0.2.0-alpha
 
 Zenith Data Recovery is proprietary freeware (see EULA.txt). It includes, or
 can work together with, the third-party components listed below. Each

@@ -1,77 +1,64 @@
-# Zenith Data Recovery (`v0.1.0-alpha`) by Rejul (RJ)
+# Zenith Data Recovery (`v0.2.0-alpha`) by Rejul (RJ)
 
-**A fast, local-first Windows data recovery desktop app — Proprietary Freeware for Evaluation & Personal Use.**
+**A fast, local-first Windows data recovery desktop app with Cross-OS Filesystems, BitLocker Decryption, DVR/Mobile Recovery, File Repair, and Built-in MCP Agent Integration.**
 
-Recover deleted, formatted, or lost files from NTFS, FAT32, exFAT, and raw/unallocated drives or disk images. Zenith combines a fast filesystem metadata parser (restoring original folder trees and filenames) with a multi-threaded, sector-aligned Deep Scan carver and crash-resumable SQLite case browsing.
+Recover deleted, formatted, or lost files from **NTFS, FAT32, exFAT, BitLocker, APFS, HFS/HFS+, Linux (`ext2/3/4`), DVR/CCTV (`WFS`, `Hikvision`, `Dahua`, `AvTech`), iOS/Android backups**, and raw/unallocated drives or disk images.
 
-![Version](https://img.shields.io/badge/version-0.1.0--alpha-orange)
+![Version](https://img.shields.io/badge/version-0.2.0--alpha-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20(64--bit)-blue)
 ![License](https://img.shields.io/badge/license-Proprietary%20Freeware-lightgrey)
+![MCP](https://img.shields.io/badge/MCP-Stdio%20%26%20HTTP%2FSSE-10B981)
 
 ![Zenith Data Recovery - Recovery Source](docs/screenshots/recovery-source.jpg)
 
+> See **[CHANGELOG.md](CHANGELOG.md)** for the full `v0.2.0-alpha` release notes.
+
 ---
 
-## Why Zenith Data Recovery?
+## What's New in `v0.2.0-alpha`
 
-* **Original Folder Tree Reconstruction:** Unlike basic raw carvers that dump nameless files into numbered folders, Zenith's **Simple Scan** parses NTFS (`$MFT`, `$Bitmap`, `$I30`, `$RECYCLE.BIN`), FAT32, and exFAT records to rebuild your real folder hierarchy and filenames.
-* **Fast, Sector-Aligned Deep Scan:** Multi-threaded signature carving with 512-byte sector-aligned dispatch, 64 KiB zero-block skipping, bad-sector zero-fill/skip-ahead recovery, and structural container validation (JPEG, PNG, PDF with `lopdf` health/repair, MP4/MOV, AVI, ZIP/DOCX/XLSX/PPTX, RAR, 7z).
-* **Local-First & Zero Cloud Dependency:** Runs 100% offline on your Windows PC. Optional Bring-Your-Own-Key (BYOK) AI naming (`Gemini`, `OpenAI`, `Ollama`) is **off by default** and stores keys in **Windows Credential Manager**.
+* **New Deep-Navy Desktop UI:** Collapsible `#0F172A` sidebar, standard `Target:` topbar selector, static pinned `Recover →` footer bar, soft-elevation buttons, Windows Explorer Icon/List/Details views, and inline File Preview (double-click or right-click).
+* **Bundled MCP Server (`zenith-mcp.exe`) with Token Auth & HTTP/SSE:** Connect **Antigravity, Claude Desktop, Cursor, Windsurf, or external/cloud AI agents** directly from **AI Integration -> MCP & Agent Access**. Supports both local `stdio` (`ZENITH_MCP_TOKEN`) and local **HTTP/SSE** (`http://127.0.0.1:4789/mcp` with `Authorization: Bearer <token>`). See **[docs/MCP_SETUP.md](docs/MCP_SETUP.md)**.
+* **BitLocker (`-FVE-FS-`) Decryption:** Unlock encrypted Windows volumes and `.img`/`.dd` images with your 48-digit recovery key or password.
+* **Apple & Linux Support:** Recover from **APFS** (including encrypted volumes), **HFS / HFS+**, and **Linux `ext2/ext3/ext4`**.
+* **DVR/CCTV & Mobile Recovery:** Support for **Dahua**, **Hikvision (`0x01` / Brainaire)**, and **AvTech** DVRs, plus a guided **iOS & Android** recovery workflow with SQLite Delete Record carving.
+* **File Repair:** Repair truncated **MP4/MOV/H.264**, **JPEG/PNG/BMP**, **PDF**, and **DOCX/XLSX/PPTX/ZIP** files.
 
 ---
 
 ## Key Features
 
-- **Dual Scan Engines (`Simple Scan` & `Deep Scan`)**:
-  - **Simple Scan (Fast):** Reconstructs live and deleted directory trees from NTFS, FAT32, and exFAT, including `$RECYCLE.BIN` original-path restoration and `$Bitmap` cluster-health checks.
-  - **Deep Scan:** Single-pass raw carving across unallocated space with structural validation, `start_offset` deduplication, and **crash-resumable SQLite checkpoints** (`Pause`, `Resume`, `Export Save`, `Import Save`).
-- **Explorer-Style Database Browsing**:
-  - Results stay in a per-drive isolated SQLite case database rather than RAM, keeping 100,000+ file scans responsive.
-  - Browse by **Path** (real folders), **Type** (grouped by file category), or **Deleted** (deleted/recoverable items only), with live search and folder-level checkboxes.
+- **Dual Scan Engines (`Simple Scan` & `Deep Scan`) + Deep Fragment Reassembler:**
+  - **Simple Scan (Fast):** Reconstructs live and deleted directory trees across NTFS (`$MFT`, `$Bitmap`, `$I30`, `$RECYCLE.BIN`), FAT32, exFAT, APFS, HFS/HFS+, and ext2/3/4.
+  - **Deep Scan & Deep Fragment Reassembly:** Multi-threaded sector-aligned raw carving (`380+` formats) with **Deep Fragment Reassembler** (bifragment gap carving & split-file reassembly for fragmented JPEGs, OLE2/Office documents, MP4/MOV, and DVR streams across cluster gaps), significantly increasing the chance of recovering intact, openable files, backed by crash-resumable SQLite checkpoints (`Pause`, `Resume`, `Export Save`, `Import Save`).
+- **Explorer-Style Case Browsing:**
+  - Browse by **Path**, **By type**, or **Deleted**, with live search, type/status filter chips, folder checkboxes, and Icon / List / Details views.
 
 ![Zenith Data Recovery - Scan & Tree](docs/screenshots/scan-and-tree.jpg)
-
-- **Safe, Multi-Threaded Copy-Out Recovery**:
-  - Adaptive memory profiling, read-ahead buffering, and pipelined writing.
-  - Writes to temporary paths first, records **SHA-256 verification hashes**, resumes interrupted recoveries without re-copying completed files, and warns if the destination is on the same drive or low on space.
-- **Whole-Disk & Lost-Partition Support**:
-  - Native MBR and GPT partition-table reader, lost-partition gap detection, disk image scanning (`.img`, `.dd`), and hot-plug drive awareness.
-- **Optional External & AI Helpers**:
-  - **PhotoRec (Optional):** Point **Settings -> PhotoRec** to your own CGSecurity PhotoRec folder as a secondary engine.
-  - **AI Integration (Optional, Off by Default):** Connect Gemini, OpenAI, or local Ollama to suggest filenames for carved files or join split text fragments.
-
-![Zenith Data Recovery - AI Integration](docs/screenshots/ai-integration.jpg)
+- **Safe Copy-Out Recovery:**
+  - Multi-threaded recovery with SHA-256 verification, bad-sector handling, and same-drive / low-space warnings.
+- **Local-First AI & MCP Integration:**
+  - Optional BYOK AI (`Gemini`, `OpenAI`, `Ollama`) stored in **Windows Credential Manager**.
+  - Built-in **MCP Server** (`stdio` + `HTTP/SSE`) exposing 10 recovery, partition-search, repair, and mobile tools.
 
 ---
 
 ## Download & Install (Windows 10 / 11 — 64-bit)
 
-Download the latest `v0.1.0-alpha` release from **[GitHub Releases](https://github.com/rejul/Zenith-Data-Recovery/releases)**:
+Download the latest `v0.2.0-alpha` release from **[GitHub Releases](https://github.com/rejul/Zenith-Data-Recovery/releases)**:
 
-1. **Portable Edition (Available Now):** Download **`ZenithDataRecovery-0.1.0-alpha-portable.zip`**, extract it to a **different drive** than the one you are recovering from, and run **`ZenithDataRecovery.exe`** as Administrator.
-2. **Verify Checksum:** Check the SHA-256 hash against [`SHA256SUMS.txt`](SHA256SUMS.txt).
-3. Follow **[INSTALL_GUIDE.md](INSTALL_GUIDE.md)** for setup details, PhotoRec configuration, and safe recovery tips.
-
-> **Alpha Notice (Windows SmartScreen & Safety):** Pre-built `v0.1.0-alpha` executables are currently unsigned, so Windows SmartScreen may show *"Windows protected your PC"*. Verify the SHA-256 checksum against `SHA256SUMS.txt`, then click **More info -> Run anyway**. Always test on non-critical data or disk images first and recover to a **different physical drive**.
-
----
-
-## Feedback, Roadmap & Sponsorship
-
-Zenith Data Recovery is in active **Public Alpha** (`v0.1.0-alpha`) — real-world testing across NTFS, FAT32, exFAT, and formatted drives directly shapes upcoming releases:
-
-* **Found a bug or recovery issue?** Open a ticket in **[Issues](https://github.com/rejul/Zenith-Data-Recovery/issues)** using the Bug Report template.
-* **Want to suggest a file signature or feature?** Open a **[Feature Request](https://github.com/rejul/Zenith-Data-Recovery/issues)** or join Discussions.
-* **Roadmap (`v0.2` → `v1.0`):**
-  * Standard Windows Installer (`.exe` / `.msi`) and code-signed binaries
-  * Direct ext4 / APFS filesystem tree reconstruction
-  * Expanded container repair (MP4/MOV `moov` rebuild, Office/ZIP validation)
+1. **Portable Edition:** Download **`ZenithDataRecovery-0.2.0-alpha-portable.zip`**, extract it to a **different drive** than the one you are recovering from, and run **`ZenithDataRecovery.exe`** as Administrator (`zenith-mcp.exe` is included right beside it).
+2. **Windows Installer:** Run the NSIS setup `.exe` (`zenith-mcp.exe` is installed under `resources\mcp\`).
+3. **Verify Checksum:** Check the SHA-256 hash against [`SHA256SUMS.txt`](SHA256SUMS.txt).
+4. Follow **[INSTALL_GUIDE.md](INSTALL_GUIDE.md)** and **[docs/MCP_SETUP.md](docs/MCP_SETUP.md)** for setup details.
 
 ---
 
-## License & Disclaimer
+## Licensing, Open-Source Roadmap & Legal
 
-Zenith Data Recovery is **Proprietary Freeware** (Copyright &copy; 2026 **Rejul (RJ)**. All Rights Reserved).
-* Free to download and run official releases for evaluation and personal use.
-* Closed-source: decompiling, reverse-engineering, modifying, or redistributing official binaries without prior written permission is prohibited.
-* Provided **"AS IS"** without warranty — see [`LICENSE`](LICENSE), [`EULA.txt`](EULA.txt), [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt), and [`SECURITY.md`](SECURITY.md) for full terms and third-party notices.
+- **Open-Source Roadmap:** Zenith Data Recovery is currently released as proprietary freeware during `alpha` testing. **Once the software reaches a mature, high-level `beta` milestone, the source code will be open-sourced.**
+- **[LICENSE](LICENSE)** — Proprietary Freeware License
+- **[EULA.txt](EULA.txt)** — End User License Agreement (`v0.2.0-alpha`)
+- **[ABOUT_NOTICE.txt](ABOUT_NOTICE.txt)** — About & Alpha Safety Notice
+- **[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)** — Open-source & third-party component notices
+- **[SECURITY.md](SECURITY.md)** — Security & vulnerability reporting policy

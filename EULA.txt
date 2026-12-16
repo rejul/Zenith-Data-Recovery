@@ -2,7 +2,7 @@ ZENITH DATA RECOVERY
 END USER LICENSE AGREEMENT (EULA)
 Proprietary Freeware - Alpha Release
 
-Software:   Zenith Data Recovery, version 0.1-alpha (the "Software")
+Software:   Zenith Data Recovery, version 0.2.0-alpha (the "Software")
 Developer:  Rejul (RJ) (the "Developer")
 Copyright (c) 2026 Rejul (RJ). All Rights Reserved.
 
