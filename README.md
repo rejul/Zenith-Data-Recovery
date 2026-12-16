@@ -68,16 +68,44 @@ Download the latest `v0.2.0-alpha` release from **[GitHub Releases](https://gith
 
 ---
 
+## Platform Support
+
+Zenith runs on **Windows 10 / 11 (64-bit)** today. Support for other operating systems is planned (see the roadmap below).
+
+| Operating system | Status | Notes |
+| --- | --- | --- |
+| **Windows 10 / 11 (64-bit)** | Available (`alpha`) | Installer and portable build. Run as Administrator to read physical drives. |
+| **Linux (x86-64)** | Planned | Packages such as AppImage and `.deb`. Reads block devices like `/dev/sdX` and `/dev/nvmeXnY`, which needs root. |
+| **macOS (Apple Silicon and Intel)** | Planned | Signed `.dmg`. Reads `/dev/diskN` and needs Full Disk Access. |
+
+**What "multi-OS" means here:**
+- **Where the app runs.** The desktop app is built with Tauri, which can target Windows, Linux and macOS. The planned work is the raw-disk access layer, the permission prompts and the installers for each system.
+- **What Zenith can already read.** Reading `APFS`, `HFS+` and Linux `ext2/3/4` volumes already works from Windows. It does not need a Mac or Linux machine.
+- **Same engines everywhere.** The scan and recovery engines are meant to behave the same on every system, so a case saved on one OS opens on another.
+- **The safety rules stay the same.** Source drives are opened read-only, and recovered files go to a different drive.
+
+---
+
 ## Future Roadmap
+
+Items below are plans, not promises. Order and scope may change based on testing and feedback.
 
 - **Phase 1 — `v0.2.x-alpha` (Current: Hardware QA & Stabilization):**
   - Community testing and edge-case hardening across **BitLocker**, **encrypted APFS**, **Linux `ext2/3/4`**, **Dahua/Hikvision/AvTech DVRs**, and **iOS/Android Mobile Recovery**.
   - Publish safe sample `.img` test fixtures so testers can verify recovery and Deep Fragment Reassembly without risking physical drives.
-- **Phase 2 — `beta` Milestone (Open-Source Release):**
+  - Deeper NTFS recovery of recently deleted files from the filesystem's own journals (`$MFTMirr`, change journal and the `$LogFile` transaction log), with results clearly marked as found in the journal.
+- **Phase 2 — Multi-OS Support:**
+  - **Linux build:** raw block-device access, root / `pkexec` elevation, AppImage and `.deb` packages, and a Linux build of the bundled MCP server.
+  - **macOS build:** `/dev/diskN` access, Full Disk Access guidance, and a signed and notarized `.dmg` for Apple Silicon and Intel.
+  - One shared test suite that runs the same disk-image fixtures on all three systems before each release.
+  - Per-OS install guides and checksums published next to the Windows ones.
+- **Phase 3 — `beta` Milestone (Open-Source Release):**
   - Publish the **full source code** under a copyleft open-source license (**`GPL-3.0`** / **`AGPL-3.0`**) for full security auditability and community PRs.
-  - Set up automated GitHub Actions release builds, checksum generation, and contributor guidelines.
-- **Phase 3 — `v1.0` & Beyond:**
+  - Set up automated GitHub Actions release builds for every supported OS, checksum generation, and contributor guidelines.
+- **Phase 4 — `v1.0` & Beyond:**
   - Expanded RAID / LVM / Storage Spaces reconstruction, deeper mobile & encrypted container support, and broader MCP agent automation workflows.
+  - Wider file-repair coverage and more DVR/CCTV vendor formats.
+  - Command-line recovery mode for scripting and headless servers.
 
 ---
 
