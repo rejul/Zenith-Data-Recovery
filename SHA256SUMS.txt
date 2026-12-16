@@ -1,3 +1,1 @@
-edc7084ad7c45a9d696b70e7700af433ced4da640d285e6399fd9d354667af7d *ZenithDataRecovery-0.1.0-alpha-portable.zip
-
 17210c700cbeebb5aa4060b03b688ee73f7e54e4268c7f3e30b5f2ad6daad588 *ZenithDataRecovery-0.2.0-alpha-portable.zip
